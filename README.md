@@ -76,6 +76,13 @@ LightCAD is proprietary software.
 - Redistribution, modification, reverse engineering, and commercial reuse are not permitted without written permission from the copyright owner.
 - The original SDK and source code are maintained separately in private repositories.
 
+Note: If Windows SmartScreen appears, click "More info" > "Run anyway".
+Download only from this official release page.
+
+Questions, bugs or suggestions:
+https://github.com/sabirsafiya75/LightCAD-Release/issues/new
+Please include your Windows version and the steps to reproduce any problem.
+
 ## Developer
 
 **LightCAD Development Team**
