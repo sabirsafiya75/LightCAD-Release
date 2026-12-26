@@ -30,7 +30,7 @@ LightCAD is a CAD (Computer-Aided Design) application designed for creating, vie
 Download the latest stable version from the **GitHub Releases** section.
 
 1. Open Releases.
-2. Download `LightCAD-v1.0.0.zip`.
+2. Download `LightCAD-v1.1.0.zip`.
 3. Extract the ZIP file.
 4. Run `LightCAD.App.exe`.
 
@@ -49,7 +49,7 @@ Download the latest stable version from the **GitHub Releases** section.
 Verify the downloaded ZIP file using PowerShell:
 
 ```powershell
-Get-FileHash ".\LightCAD-v1.0.0.zip" -Algorithm SHA256
+Get-FileHash ".\LightCAD-v1.1.0.zip" -Algorithm SHA256
 ```
 
 Expected SHA-256:
